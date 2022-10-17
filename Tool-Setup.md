@@ -1,4 +1,6 @@
-This repository contains the [Chitralekha](https://github.com/AI4Bharat/Chitralekha-Backend) Backend codebase. The backend is built using Django and Django Rest Framework.
+The Backend codebase is available under [Chitralekha-Backend](https://github.com/AI4Bharat/Chitralekha-Backend). 
+<br>
+The backend is built using Django and Django Rest Framework.
 
 ## Pre-requisites
 
