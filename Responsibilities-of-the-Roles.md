@@ -1,32 +1,32 @@
-## Responsibilities of an Admin
+## Admin
 << To be filled >>
 
 
-## Responsibilities of an Organization Owner
+## Organization Owner
 << To be filled >>
 
 
-## Responsibilities of a Project Manager
+## Project Manager
 << To be filled >>
 
 
-## Responsibilities of an Universal Editor
+## Universal Editor
 << To be filled >>
 
 
-## Responsibilities of a Transcription Editor
+## Transcription Editor
 << To be filled >>
 
 
-## Responsibilities of a Transcription Reviewer
+## Transcription Reviewer
 << To be filled >>
 
 
-## Responsibilities of a Translation Editor
+## Translation Editor
 << To be filled >>
 
 
-## Responsibilities of a Translation Reviewer
+## Translation Reviewer
 <To be filled>
 
 
