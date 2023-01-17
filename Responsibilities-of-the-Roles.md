@@ -45,12 +45,12 @@
 
 
 ## Transcription Reviewer
-* Reviewer can review the edited transcription.
+* Reviewer can make more edits in the edited transcription and save it.
 
 
 ## Translation Editor
-* Edit the Transcript and save it.
+* Edit the Translation and save it.
 
 
 ## Translation Reviewer
-* Reviewer can review the edited translation.
+* Reviewer can make more edits in the edited translation and save it.
