@@ -2,14 +2,14 @@ Documentation for deployment (in-progress).
 
 ## AI4Bharat instances
 
-### Beta
+### Production
 
-Early-version of the new Chitralekha platform. (Will be made as `dev` once v1 is released)
+The new Chitralekha platform.
 
-- Frontend: https://beta.chitralekha.ai4bharat.org
+- Frontend: https://chitralekha.ai4bharat.org
   - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Frontend/tree/master
   - Deployment mode: GitHub Pages (automated)
-- Backend: https://backend.beta.chitralekha.ai4bharat.org
+- Backend: https://backend.chitralekha.ai4bharat.org
   - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Backend/tree/beta
   - Deployment mode: Manual
 
