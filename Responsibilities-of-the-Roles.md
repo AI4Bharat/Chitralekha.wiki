@@ -20,12 +20,12 @@
 * Create a Task in a video and assign it to a member of the project.
 * Delete tasks.
 * Task types are as following
-** Transcription Edit
-** Transcription Review
-** Translation Edit
-** Translation Review
+  1. Transcription Edit
+  2. Transcription Review
+  3. Translation Edit
+  4. Translation Review
 
-**Points to remember while creating tasks:**
+**Points to remember while creating tasks**
 * While creating translation tasks, the target language has to be specified.
 * Same user can’t be the editor and reviewer of subtitles/translations of a video.
 
