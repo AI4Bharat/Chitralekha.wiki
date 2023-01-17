@@ -8,7 +8,7 @@
 * Update roles and basic info of members.
 * Create new projects.
 
-Points to remember while creating a project:
+**Points to remember while creating a project:**
 * While creating a project, default workflow and target languages can be specified.
 * If Translation Task is selected in Default Workflow, Target Languages will be a compulsory field.
 * Only a user with Project Manager role and above can be assigned as manager of a project.
