@@ -13,6 +13,15 @@ The new Chitralekha platform.
   - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Backend/tree/beta
   - Deployment mode: Manual
 
+### Development
+
+- Frontend: https://dev.chitralekha.ai4bharat.org/
+  - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Frontend/tree/develop2
+  - Deployment mode: Azure CDN (automated)
+- Backend: https://backend.dev.chitralekha.ai4bharat.org
+  - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Backend/tree/dev
+  - Deployment mode: Manual
+
 ### Lightweight version
 
 Old Chitralekha tool (which might soon be depreceated)
