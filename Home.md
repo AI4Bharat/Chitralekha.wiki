@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-    <em>An open source video subtitling tool for Indic languages using ML models</em>
+    <em>An open-source video transcreation platform for Indic languages using ML models</em>
 </p>
 
 <p align="center">
