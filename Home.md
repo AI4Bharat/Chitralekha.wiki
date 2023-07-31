@@ -15,9 +15,9 @@
 
 ***
 
-*[Chitralekha](http://chitralekha.ai4bharat.org/)* is an open-source video transcreation platform for video subtitling across various Indic languages, using ML model support (ASR for Transcription, NMT for Translation and TTS for voice-over)
+*[Chitralekha](http://chitralekha.ai4bharat.org/)* is an open-source video transcreation platform for video subtitling and voice-over generation across various Indic languages, using ML model support (ASR for Transcription, NMT for Translation and TTS for voice-over)
 
-Chitralekha offers support for editing YouTube videos and mp3 audio files, transcription generation process (Ex: Models, YouTube Original Source captions, Custom subtitle files and manually entered subtitles).
+Chitralekha offers support for editing YouTube videos and mp3 audio files, transcription generation process (Ex: Models, YouTube Original Source captions, Custom subtitle files and manually entered subtitles), translation generation process (ex: model, manually entered subtitles) and voice-over generation process (manually recorded and TTS model) 
 
 <br>
 
@@ -32,8 +32,8 @@ Chitralekha offers support for editing YouTube videos and mp3 audio files, trans
 </p>
 
 ## Why Chitralekha?
-In the current world, there are numerous informative videos available online. Mostly they are associated with very few languages. The usefulness of the content can be increased by creating the sub-titles of these across various Indic languages. 
-With millions of hours of video contents, it becomes harder to manually create the multi-lingual sub-titles. This is where Chitraleka comes to the rescue.
+In the current world, there are numerous informative videos available online. Mostly they are associated with very few languages. The usefulness of the content can be increased by creating sub-titles and voice-overs for these across various Indic languages. 
+With millions of hours of video contents, it becomes harder to manually create the multi-lingual sub-titles and voice-over. This is where Chitraleka comes to the rescue.
 
 The existing state-of-the-art ASR, Translation and TTS ML models can power the Chitralekha tool, and provide the platform for Transcriptionists/Translators/voice-over recording persons to create multi-lingual sub-titles and voice-over at scale with high accuracy. 
 
