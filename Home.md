@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-    <em>An open-source video transcreation platform for Indic languages using ML models</em>
+    <em>Bridnging India's language barrier by AI-driven multilingual transcreation of videos</em>
 </p>
 
 <p align="center">
