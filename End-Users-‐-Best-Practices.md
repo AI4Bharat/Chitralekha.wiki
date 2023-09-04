@@ -3,12 +3,13 @@
 It has been noticed that many of the Chitralekha users have been facing some common, very basic issues that can easily be sorted out by the users themselves without any external help. Below is a list of best practices to follow while using Chitralekha to avoid/overcome some such common errors.
 
 1. Always have only one browser tab opened for Chitralekha.
-2. Should you notice any unusual activity on Chitralekha, before you get external help, try to clear your browser cache & cookies and hard refresh the page. Often times this will resolve the problem.
+2. Should you notice any unusual activity on Chitralekha, before you get external help, try to clear your browser cache & cookies.
 3. After a work session, rather than leave the Chitralekha tab open until the next time the tool is visited, it is recommended to:
 * Save your progress,
 * Close the tab and
 * Open fresh the next time.
 This will allow the tool to reflect all the changes previously made.
+4. While in the editing page, before jumping to a new page ensure that save button is manually clicked. After editing the last few cards of a page, manually save the changes before pressing play on the video that might automatically take the user to the next page. 
 4. Contact your Project Manager, in case you are having any issues with
 the tasks/videos.
 5. As an escalation, if there are any issues noticed in the Chitralekha platform:
