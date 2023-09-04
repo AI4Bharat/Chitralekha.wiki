@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-    <em>Bridnging India's language barrier by AI-driven multilingual transcreation of videos</em>
+    <em>Bridging India's language barrier by AI-driven multilingual transcreation of videos</em>
 </p>
 
 <p align="center">
