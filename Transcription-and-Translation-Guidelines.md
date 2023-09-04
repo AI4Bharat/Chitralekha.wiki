@@ -1,0 +1,60 @@
+# **Transcription**
+
+## Duration
+• Subtitles should appear and disappear exactly when the words are spoken. 
+
+## Length
+• It is recommended not to exceed a maximum of 42 characters per line, which is on average 7 words per line. 
+
+## Structure
+• Do not merge the end and beginning of two sentences.
+• Ensure sentences have proper punctuation. 
+
+## Line Treatment
+• Text should usually be kept to one line
+• Should not exceed 2 lines 
+
+## Complete Sentence
+• Recommended to complete a sentence in one text-tab/card. Do not split a sentence if not necessary for length/speed.
+• If the complete sentence exceeds 2 lines, split the sentence into more text-tabs/cards. 
+• In cases where a single sentence is to be split into two tabs/cards or two lines, follow these basic principles:
+* The line should be broken 
+> After punctuation marks
+> Before conjunctions 
+> Before prepositions
+* The line break should not separate linguistic units such as
+> A noun from an article
+> A noun from an adjective
+> A first name from a last name
+> A verb from a subject pronoun
+> A prepositional verb from its preposition
+> A verb from an auxiliary, reflexive pronoun or negation.
+> Do not break a person’s name or title into separate lines or tabs/cards.
+
+
+**# Translation**
+
+• Edit translations to be as short as possible without changing its meaning. 
+
+• Ensure the number of words in the target language does not exceed the number of words in the source language by 3 words.
+Check the colour of the number given under each text-tab/card which indicates the above. The number denotes the count for words in the tab. 
+* If the number is green in colour, it means the number of words in the target language is same as or close enough to the number of words in the source language. This ensures sufficient time for the text in the tab/card to be voiced during the voice over task. 
+* If the number is red in colour, it means the number of words in the target language is significantly more than the number of words in the source language. In such a scenario, during voice over of the particular tab/card, there will be lack of clarity in speech due to insufficient time to voice the text. 
+Therefore, when the colour is red, try to reduce the word count of the target language to match that of the source language. Less is fine. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+REFERENCES
+•	https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements
+•	https://www.ted.com/participate/translate/subtitling-tips
+•	https://engagemedia.org/help/best-practices-for-online-subtitling/
