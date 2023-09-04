@@ -1,38 +1,38 @@
-# **Transcription**
+## **Transcription**
 
-## Duration
+### Duration
 • Subtitles should appear and disappear exactly when the words are spoken. 
 
-## Length
+### Length
 • It is recommended not to exceed a maximum of 42 characters per line, which is on average 7 words per line. 
 
-## Structure
+### Structure
 • Do not merge the end and beginning of two sentences.
 • Ensure sentences have proper punctuation. 
 
-## Line Treatment
+### Line Treatment
 • Text should usually be kept to one line
 • Should not exceed 2 lines 
 
-## Complete Sentence
+### Complete Sentence
 • Recommended to complete a sentence in one text-tab/card. Do not split a sentence if not necessary for length/speed.
 • If the complete sentence exceeds 2 lines, split the sentence into more text-tabs/cards. 
 • In cases where a single sentence is to be split into two tabs/cards or two lines, follow these basic principles:
-* The line should be broken 
-> After punctuation marks
-> Before conjunctions 
-> Before prepositions
-* The line break should not separate linguistic units such as
-> A noun from an article
-> A noun from an adjective
-> A first name from a last name
-> A verb from a subject pronoun
-> A prepositional verb from its preposition
-> A verb from an auxiliary, reflexive pronoun or negation.
-> Do not break a person’s name or title into separate lines or tabs/cards.
+1. The line should be broken 
+* After punctuation marks
+* Before conjunctions 
+* Before prepositions
+2. The line break should not separate linguistic units such as
+* A noun from an article
+* A noun from an adjective
+* A first name from a last name
+* A verb from a subject pronoun
+* A prepositional verb from its preposition
+* A verb from an auxiliary, reflexive pronoun or negation.
+* Do not break a person’s name or title into separate lines or tabs/cards.
 
 
-**# Translation**
+## **Translation**
 
 • Edit translations to be as short as possible without changing its meaning. 
 
@@ -55,6 +55,6 @@ Therefore, when the colour is red, try to reduce the word count of the target la
 
 
 REFERENCES
-•	https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements
-•	https://www.ted.com/participate/translate/subtitling-tips
-•	https://engagemedia.org/help/best-practices-for-online-subtitling/
+1. https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements
+2. https://www.ted.com/participate/translate/subtitling-tips
+3. https://engagemedia.org/help/best-practices-for-online-subtitling/
