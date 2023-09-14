@@ -4,7 +4,7 @@
 • Subtitles should appear and disappear exactly when the words are spoken. 
 
 ### Length
-• It is recommended not to exceed a maximum of 42 characters per line, which is on average 7 words per line. 
+• It is recommended  to maintain a word count range of 15 to 20 words per card in case of lectures. And for entertainment content, the recommendation is to maintain an approximate of 14 words per card for easy readability. 
 
 ### Structure
 • Do not merge the end and beginning of two sentences.
