@@ -47,6 +47,8 @@ It is recommended to try one complete flow of process - Starting with transcript
 
 * A Translation edit task
 
+![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/21a477cb-d6ee-4b0c-a118-44d4111776fd)
+
 * And a Voice Over edit task
 
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/74f4f71a-d9e8-4eea-b6b7-8db102f6eefc)
