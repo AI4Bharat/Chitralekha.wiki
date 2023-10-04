@@ -55,5 +55,5 @@ It is recommended to try one complete flow of process - Starting with transcript
 
 5. **Revisit the Demo Videos**
 
-Revisiting the demo Youtube Playlist when stuck may help resolve most issues. # ## #  
+Revisiting the demo Youtube Playlist when stuck may help resolve most issues.
 
