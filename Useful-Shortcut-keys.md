@@ -2,12 +2,12 @@ Keyboard Shortcuts are available on Chitralekha to assist users in performing ac
 
 Following are the Keyboard Shortcuts:
 
-1. Next Card - **Ctrl+ArrowDown**
-2. Previous Card - **Ctrl+ArrowUp**
+1. Next Card - **Ctrl+m**
+2. Previous Card - **Ctrl+i**
 
 
-3. Next Page - **Ctrl+ArrowRight**
-4. Previous Page - **Ctrl+ArrowLeft**
+3. Next Page - **Ctrl+l**
+4. Previous Page - **Ctrl+k**
 
 
 5. Add a card - **Ctrl+a**
