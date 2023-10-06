@@ -23,7 +23,7 @@ The **Project Manager** has access to the following Project wise Report Types:
    * Voice Over
 
 
-**Following are the Fields and Field Definitions for the various Report types.**
+**Following are the Fields and Field Definitions for the various Report Types.**
 
 ### **Task**
 
@@ -42,7 +42,7 @@ The **Project Manager** has access to the following Project wise Report Types:
 `*Task Description`     |  Description given to the video   |
 `*Completion Time`      |  Time taken to complete the task   |
 
-* These columns are not visible by default. To be made visible, they may be selected from the **view column** icon on the top right. 
+ *These columns are not visible by default. To be made visible, they may be selected from the **view column** icon on the top right. 
 
 ### **User**
 
