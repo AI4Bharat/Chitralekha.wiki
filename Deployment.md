@@ -10,7 +10,7 @@ The new Chitralekha platform.
   - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Frontend/tree/master
   - Deployment mode: GitHub Pages (automated)
 - Backend: https://backend.chitralekha.ai4bharat.org
-  - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Backend/tree/beta
+  - Repo_Branch: https://github.com/AI4Bharat/Chitralekha-Backend/tree/master
   - Deployment mode: Manual
 
 ### Development
