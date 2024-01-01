@@ -18,4 +18,4 @@ Following are the Keyboard Shortcuts:
 8. Subscript - **Ctrl+b**
 
 9. Undo text - **Ctrl+z**
-10. Redo - **Shift+Ctril+z**
+10. Redo - **Shift+Ctrl+z**
