@@ -16,3 +16,6 @@ Following are the Keyboard Shortcuts:
 
 7. Superscript - **Ctrl+e**
 8. Subscript - **Ctrl+b**
+
+9. Undo text - **Ctrl+z**
+10. Redo - **Shift+Ctril+z**
