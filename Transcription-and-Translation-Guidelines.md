@@ -43,6 +43,25 @@ Check the colour of the number given under each text-tab/card which indicates th
 Therefore, when the colour is red, try to reduce the word count of the target language to match that of the source language. Less is fine. 
 
 
+## **Voice Over**
+
+### Machine Generated Voice Over
+
+• Ensure that the voice for each card is listened to before completing the task to ensure they are all accurate and of high quality.
+
+• Should a card have lack of clarity when played, try rewording the sentence in the card to ensure the words can be spoken within the given duration. In most cases, the cause for lack of speech clarity is too many words in the card than can be voiced in the set duration. 
+
+• Note that the duration of each card cannot be edited in Voice Over. This has been set to match the overall duration of the video. 
+
+• In cases where there are numbers or decimals in the card, there is a possibility that voice is not generated. Rewrite the number/decimal in words and regenerate voice in such situations. 
+
+### Manual Voice Over
+
+• Ensure that recordings are done in a quiet room with no background noise. 
+
+• Ensure the mic used for recording the voice is of good quality. 
+
+• Space out the voice recording to match the duration set for the card to ensure there are no silences or lack of clarity. 
 
 
 
