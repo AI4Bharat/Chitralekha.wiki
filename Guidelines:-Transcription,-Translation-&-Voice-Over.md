@@ -16,7 +16,9 @@
 
 ### Complete Sentence
 • Recommended to complete a sentence in one text-tab/card. Do not split a sentence if not necessary for length/speed.
+
 • If the complete sentence exceeds 2 lines, split the sentence into more text-tabs/cards. 
+
 • In cases where a single sentence is to be split into two tabs/cards or two lines, follow these basic principles:
 1. The line should be broken 
 * After punctuation marks
