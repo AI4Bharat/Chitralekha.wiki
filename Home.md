@@ -60,6 +60,56 @@ Chitralekha supports editing the transcriptions both in the source and target la
 ### `Voice-over Support` 
 Chitralekha supports editing of voice-over both in translation language.
 
+### 'Additional Major Features'
+
+#### Regeneration Icon
+In case of an API fail for a Machine Generated source type Transcription or Translation task, when status shows as ‘processing failed’, the Org Owner or Project Manager can regenerate the response by clicking on the unlock icon on the right of the task row.
+
+#### Project Cloning
+Org Owners can clone multiple projects from one project template and thereby create up to a maximum of 20 projects at once.
+Go to Projects under Organisation – Click on Create Bulk Projects from Templates – enter the number of projects to be created – select an existing project from the drop-down menu as template for the project settings to be cloned – enter the titles of the projects to be created – click on create project.
+
+#### Speaker Tagging
+When there are multiple speakers in a video, Chitralekha offers a speaker tagging feature. When adding a new video under a project, select ‘Multiple Speakers’ and enter the speakers’ details in the given section before ‘creating’ the video. When transcription is then auto generated, the various speakers will be tagged as per given details. 
+
+#### Reports
+Various reports are available for viewing depending on the role of the user – Task Report, Project Report, User Report and Language Report. It is also possible for users depending on their role to enable the option for various E-mail reports to be sent via E-mail (Please refer to the section, ‘Email Reports’ for further information). 
+
+#### Bulk Video Uploads
+Apart from uploading videos individually, the project managers have the option to also upload videos in bulk and there create multiple tasks at once. When a project is selected, under the ‘Videos’ section, next to the ‘Create a New Video/Audio’ tab, there is a second tab, ‘Bulk Video Upload’. Clicking on this will allow the user to upload a csv file with details of the videos and tasks to be created. Click on ‘info’ next to ‘Bulk Video Upload’ to view a sample of a csv file. Use this sample as a template to create the csv to be uploaded. (For more details on bulk video uploads, please refer to the section, ‘Bulk Video Upload’).
+
+#### Background Music Integration
+
+#### Upload Subtitles to Youtube
+
+
+### 'Additional Minor Features'
+
+#### Enable Video Integration
+If the user wishes to download the final Voice Over output as an integrated (audio and video) file, the option to ‘Enable Video Integration’ should be checked in Project Settings. 
+
+#### Task Queue Status
+To check what tasks are currently being processed, the task queue status icon (sand timer) on the top right of the page, will show the list of tasks that are in queue for processing. 
+
+#### Reopen Translation
+Once a translation task is completed, if the need arises to reopen the task to make further edits, the ‘Reopen’ icon on the right side of the task row maybe clicked. Please note that when a translation task is reopened, the corresponding voice over task will be deleted. 
+
+#### Merge
+The merge icon visible on top of each card in transcription and translation tasks can be used to merge the current card with the next card to form a single card. The time duration will also be merged. 
+
+#### Split
+The split icon visible on top of the transcription task screen next to the info icon, will allow users to split the contents of a card into two cards. Place the cursor next to the word after which the card is to be split, and click on the icon. The time duration will also be reset to match this splitting. 
+
+#### Transliteration
+Checking the transliteration box under settings in the translation tasks page will allow the users to type a word in English script in the translation card and choose a corresponding word in the target language of the task from a drop down menu. 
+
+#### Superscript/Subscript
+Enabling the Superscript/Subscript option under settings in the transcription/translation tasks page will permit the users to convert numbers to superscript or subscript in equations where necessary. 
+
+#### Find and Replace
+The find and replace icon on top of the transcription and translation task page will allow users to find a word from the task by entering the word in the find text box and replacing it with any new word that can be entered in the replace text box.  
+
+
 ## Overview and Demo Video
 [![Chitralekha Overview & Demo](https://github.com/AI4Bharat/Chitralekha-App/blob/master/docs/chitralekha/images/chitralekha-demo.png)](https://www.youtube.com/watch?v=wmtYXKupumA) 
 
