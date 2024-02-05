@@ -29,6 +29,7 @@ The **Project Manager** has access to the following Project wise Report Types:
 
 **Field**               | **Field Definition**                    |
 :---------------------- | :------------------------------------- |
+`Project ID`            |  ID of the project   |
 `Project Name`          |  Name of the project  |
 `Video name`            |  Name of the video   |
 `Duration`              |  Duration of the video   |
