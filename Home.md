@@ -60,7 +60,7 @@ Chitralekha supports editing the transcriptions both in the source and target la
 ### `Voice-over Support` 
 Chitralekha supports editing of voice-over both in translation language.
 
-### 'Additional Major Features'
+### `Additional Major Features`
 
 #### Regeneration Icon
 In case of an API fail for a Machine Generated source type Transcription or Translation task, when status shows as ‘processing failed’, the Org Owner or Project Manager can regenerate the response by clicking on the unlock icon on the right of the task row.
@@ -83,7 +83,7 @@ Apart from uploading videos individually, the project managers have the option t
 #### Upload Subtitles to Youtube
 
 
-### 'Additional Minor Features'
+### `Additional Minor Features`
 
 #### Enable Video Integration
 If the user wishes to download the final Voice Over output as an integrated (audio and video) file, the option to ‘Enable Video Integration’ should be checked in Project Settings. 
