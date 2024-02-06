@@ -9,7 +9,7 @@ To visit the Youtube Playlist [Click here](https://www.youtube.com/watch?v=Jq3Cc
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/df856956-74ef-440f-af68-cbd7344d1658)
 
 
-2. **Email Contact for Signup confirmation**
+2. **Email Contact for Signup Confirmation**
 
 After having gone through the videos, if the user decides that Chitralekha is the apt tool that will serve their purpose, the user may contact Team Chitralekha via email (chitralekha_support@ai4bharat.org):
 
