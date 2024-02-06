@@ -29,7 +29,6 @@ The **Project Manager** has access to the following Project wise Report Types:
 
 **Field**               | **Field Definition**                    |
 :---------------------- | :------------------------------------- |
-`Project ID`            |  ID of the project   |
 `Project Name`          |  Name of the project  |
 `Video name`            |  Name of the video   |
 `Duration`              |  Duration of the video   |
@@ -64,6 +63,7 @@ Note: If the **Project** column is deselected, all values will be an aggregate t
 
 Field                   | Field Definition                       |
 :---------------------- | :------------------------------------- |
+`Project ID`            |  ID of the project   |
 `Title`                 |  Name of the project   |
 `Managers`              |  Name of the Project Managers for the project   |
 `Video Count`           |  Number of videos in the project   |
