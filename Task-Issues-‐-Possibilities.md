@@ -13,9 +13,10 @@ Possible issue types are as follows:
 * If the timing of the last card of the task exceeds the total duration of the video. It is important that the end time of the last card of the task is within the total duration of the video. Delete if the additional cards are unnecessary, or else correct the timestamps. 
 
 2. Empty Cards
+
 Cards cannot be left empty. In such cases, please enter a text or delete the card if not needed. 
 
 3. Cards where voice is inactive in Voice Over
 All cards must have a manually recorded or auto-generated voice. 
 * If the voice is inactive in a card where voice has been auto-generated, make a small edit in the text and regenerate voice. 
-* If voice is missing in a manually recorded task, please record the voice for the card. * 
+* If voice is missing in a manually recorded task, please record the voice for the card.  
