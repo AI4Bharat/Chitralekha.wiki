@@ -60,7 +60,7 @@ Chitralekha supports editing the transcriptions both in the source and target la
 ### `Voice-over Support` 
 Chitralekha supports editing of voice-over both in translation language.
 
-### `Additional Major Features`
+### `Additional Critical Features Chitralekha Offers`
 
 #### Regeneration Icon
 In case of an API fail for a Machine Generated source type Transcription or Translation task, when status shows as ‘processing failed’, the Org Owner or Project Manager can regenerate the response by clicking on the unlock icon on the right of the task row.
@@ -73,7 +73,7 @@ Go to Projects under Organisation – Click on Create Bulk Projects from Templat
 When there are multiple speakers in a video, Chitralekha offers a speaker tagging feature. When adding a new video under a project, select ‘Multiple Speakers’ and enter the speakers’ details in the given section before ‘creating’ the video. When transcription is then auto generated, the various speakers will be tagged as per given details. 
 
 #### Reports
-Various reports are available for viewing depending on the role of the user – Task Report, Project Report, User Report and Language Report. It is also possible for users depending on their role to enable the option for various E-mail reports to be sent via E-mail (Please refer to the section, ‘Email Reports’ for further information). 
+Various reports are available for viewing depending on the role of the user – Task Report, Project Report, User Report and Language Report. (Refer to 'Reports and Dashboard' for more details). It is also possible for users depending on their role to enable the option for various E-mail reports to be sent via E-mail (Please refer to the section, ‘Email Reports’ for further information). 
 
 #### Bulk Video Uploads
 Apart from uploading videos individually, the project managers have the option to also upload videos in bulk and there create multiple tasks at once. When a project is selected, under the ‘Videos’ section, next to the ‘Create a New Video/Audio’ tab, there is a second tab, ‘Bulk Video Upload’. Clicking on this will allow the user to upload a csv file with details of the videos and tasks to be created. Click on ‘info’ next to ‘Bulk Video Upload’ to view a sample of a csv file. Use this sample as a template to create the csv to be uploaded. (For more details on bulk video uploads, please refer to the section, ‘Bulk Video Upload’).
