@@ -7,3 +7,7 @@ There is a limit for the entries and tasks that can be entered in one CSV:
 * Total number of Translation tasks permitted in one CSV - 
 * Total number of Voice Over tasks permitted in one CSV - 
 * Total number of CSV uploads permitted for one user in one day - 
+
+Below is a screenshot of the sample CSV template:
+
+![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/13ca9ec5-4457-41e7-97d7-f19692b215cc)
