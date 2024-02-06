@@ -7,8 +7,10 @@ Once the user has completed editing/reviewing a task, and clicks on the complete
 
 Possible issue types are as follows:
 * Time issue in the sentence
-> If the end time of the card is less than the start time of the same card
-> If the start time of the card is less than the end time of the previous card
-> 
+> If the end time of the card is less than the start time of the same card. Correct the timestamps in such cases.
+> If the start time of the card is less than the end time of the previous card. In cases where the reported card with the issue is the first card of any page, please be sure to check that the start time of the card is not less than the end time of the previous card, which is the last card of the previous page. Correct the timestamps in such cases. 
+> If card timings have been duplicated. Card timings cannot overlap. Delete duplicate cards or correct the timestamps. 
+> If the timing of the last card of the task exceeds the total duration of the video. It is important that the end time of the last card of the task is within the total duration of the video. Delete if the additional cards are unnecessary, or else correct the timestamps. 
 
-If the card is empty as cards cannot be left empty. In such cases, please enter a text or delete the card if not needed. 
+* Empty Cards
+Cards cannot be left empty. In such cases, please enter a text or delete the card if not needed. 
