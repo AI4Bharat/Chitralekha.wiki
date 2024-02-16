@@ -78,6 +78,15 @@ Various reports are available for viewing depending on the role of the user – 
 #### Bulk Video Uploads
 Apart from uploading videos individually, the project managers have the option to also upload videos in bulk and there create multiple tasks at once. When a project is selected, under the ‘Videos’ section, next to the ‘Create a New Video/Audio’ tab, there is a second tab, ‘Bulk Video Upload’. Clicking on this will allow the user to upload a csv file with details of the videos and tasks to be created. Click on ‘info’ next to ‘Bulk Video Upload’ to view a sample of a csv file. Use this sample as a template to create the csv to be uploaded. (For more details on bulk video uploads, please refer to the section, ‘Bulk Video Upload’).
 
+#### Glossary 
+A glossary feature is available in Chitralekha which maybe useful during time of translation. While doing translation tasks, in cases where the user would like a certain word to be translated/transliterated in a specific way:
+for example, the English word 'Python' to remain as 'Python' and not be translated to the local language across the video 
+the user may add this correction in the glossary. This correction could be applied across the video.  It will also be possible for users to view the glossary.
+
+The newly added glossary will be used to automatically replace words in newly created Translation Edit tasks. Please note that the glossary additions will only be reflected in tasks created after the correction has been made in the glossary and not to the already existing tasks. 
+
+It is possible for the Organisation Owners to upload a list of glossary in bulk to be applied across tasks. This list needs to be done in a csv format following the given template.  
+
 #### Background Music Integration
 
 #### Upload Subtitles to Youtube
