@@ -4,6 +4,9 @@ A new **Glossary** feature is now available in Chitralekha. While doing Translat
 * Click on the account name visible on the top right of the screen.
 * And go to _My Glossary_
 
+![Glossary Screenshots](https://github.com/AI4Bharat/Chitralekha/assets/139530486/57edd8e3-e853-466a-b8b2-b34fbd39c3c4)
+
+
 To add new words to the Glossary:
 * Click on Add New Glossary
 * Select the _Source Language_ and the _Target Language_
