@@ -83,9 +83,9 @@ A glossary feature is available in Chitralekha which maybe useful during time of
 for example, the English word 'Python' to remain as 'Python' and not be translated to the local language across the video 
 the user may add this correction in the glossary. This correction could be applied across the video.  It will also be possible for users to view the glossary.
 
-The newly added glossary will be used to automatically replace words in newly created Translation Edit tasks. Please note that the glossary additions will only be reflected in tasks created after the correction has been made in the glossary and not to the already existing tasks. 
+The newly added glossary will be used to automatically replace words in newly created Translation Edit tasks. 
 
-It is possible for the Organisation Owners to upload a list of glossary in bulk to be applied across tasks. This list needs to be done in a csv format following the given template.  
+It is possible for the Organisation Owners to upload a list of glossary in bulk to be applied across tasks. 
 
 #### Background Music Integration
 
