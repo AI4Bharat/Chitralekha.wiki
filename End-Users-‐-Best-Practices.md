@@ -10,7 +10,7 @@ It has been noticed that many of the Chitralekha users have been facing some com
 * Open fresh the next time.
 This will allow the tool to reflect all the changes previously made.
 4. While in the editing page, before jumping to a new page ensure that save button is manually clicked. After editing the last few cards of a page, manually save the changes before pressing play on the video that might automatically take the user to the next page. 
-5. It is highly recommended to follow the complete work flow, starting with Transcription Edit - Transcription Review - Translation Edit - Translation Review - VoiceOver Edit - VoiceOver Review). The role of the reviewer is critical in verifying the task and ensuring high quality output.  
+5. It is highly recommended to follow the complete work flow, starting with Transcription Edit - Transcription Review - Translation Edit - Translation Review - VoiceOver Edit - VoiceOver Review. The role of the reviewer is critical in verifying the task and ensuring high quality output.  
 6. It is recommended that the users follow the published guidelines for Transcription and Translation, also to ensure high quality output. 
 6. Contact your Project Manager, in case you are having any issues with
 the tasks/videos.
