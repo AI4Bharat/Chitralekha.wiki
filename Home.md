@@ -65,7 +65,7 @@ Chitralekha supports editing of voice-over both in translation language.
 #### Regeneration Icon
 In case of an API fail for a Machine Generated source type Transcription or Translation task, when status shows as ‘processing failed’, the Org Owner or Project Manager can regenerate the response by clicking on the unlock icon on the right of the task row.
 
-#### Project Cloning
+#### Bulk Project Creation
 Org Owners can clone multiple projects from one project template and thereby create up to a maximum of 20 projects at once.
 Go to Projects under Organisation – Click on Create Bulk Projects from Templates – enter the number of projects to be created – select an existing project from the drop-down menu as template for the project settings to be cloned – enter the titles of the projects to be created – click on create project.
 
