@@ -35,7 +35,7 @@ A new **Glossary** feature is now available in Chitralekha. While doing Translat
 
 ![Glossary target text in task](https://github.com/AI4Bharat/Chitralekha/assets/139530486/c38f134e-fed1-4d50-b50e-3a3e75473575)
 
-This way, the same word appearing across that task will be replaced by the new Target Text and also in any task that will be created there after for the user with the same target language. Please note that words corrections via glossary can be made in the task this way only if the specific task was originally assigned to this particular user. 
+This way, the same word appearing in any translation task that will be created there after for the user with the same target language, will be replaced by the new Target Text. Please note that word corrections via glossary can be made in the task this way only if the specific task was originally assigned to this particular user. 
 
 The newly added word will now be visible in the user's My Glossary page as well.
 Please also note that capitals do not matter. Chitralekha will present the word in the most appropriate manner.
