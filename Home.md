@@ -52,7 +52,7 @@ Chitralekha supports importing videos and optional subtitles from YouTube. It al
 Chitralekha supports translating the transcription into English and 12 Indian languages supported by IndicTrans model. Eventually it would be a Plug & Play feature.
 
 ### `Transcription Support` 
-Chitralekha supports transcribing the input video with IndicASR for English and 9 Indian languages. This automatically creates timestamped transcription cards which can be edited. Eventually it would be a Plug & Play feature.
+Chitralekha supports transcribing the input video with IndicASR for English and 9 Indian languages. This automatically creates timestamped transcription cards which can be edited. Eventually it would be a Plug & Play feature. The transcription output can optionally further be paraphrased to be grammatically correct sentences if proper documentation of the content is required. 
 
 ### `Transliteration Support` 
 Chitralekha supports editing the transcriptions both in the source and target languages in Roman characters with IndicXlit support.
