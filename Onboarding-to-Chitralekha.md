@@ -55,3 +55,19 @@ It is recommended to try one complete flow of process - Starting with transcript
 
 Revisiting the demo Youtube Playlist when stuck may help resolve most issues.
 
+**Additional Useful Information**
+
+1. **Task Upload and Processing Status**
+
+Once you have entered the audio or video URL to be uploaded to Chitralekha, the file will be added to the task queue. All tasks are processed in the order in which they were uploaded. To monitor the progress, click on the sand timer icon located at the top right corner of the page. This section displays the status of your uploads, categorized by task type, allowing you to track which tasks are pending, in progress, or completed.
+
+<img src="https://github.com/user-attachments/assets/26aee7cf-3665-4183-a508-35e88b2352c5" />
+
+Note that the time taken to process a video is dependent on the duration and the task type. 
+* Longer videos will take longer time to process.
+* Translation voice over tasks will take longer to process and become active than transcription tasks. 
+
+2. The translation-voice over tasks will become active for editing only after the corresponding transcription task is sucessfully completed. When a task is ready for editing, the status will be selected source with the icon of a pencil that is active. Once a task is opened, the status will change from **selected source** to **in progress**. 
+
+
+
