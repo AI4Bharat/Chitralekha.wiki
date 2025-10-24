@@ -1,8 +1,13 @@
 # Supported Input & Output File Formats
 ### Source File Formats :
-Chitralekha is currently supporting audio & video from the following sources:
-1. Youtube (All formats)
-2. Google Drive (mp3 files only)
+Chitralekha is currently supporting audio & video from any online storage such as:
+1. Azure Blob
+2. S3
+3. Google Drive (mp3 and mp4)
+
+Note: **Youtube is currently not supported**
+
+Video/Audio that is to be transcribed and/or translated in Chitralekha is to be first uploaded to one of the above and the url to the file may be used in Chitralekha to upload to the file to the tool for transcription/translation. Remember that the file should be made public in the storage settings for it to be accessible in Chitralekha after upload. 
 
 ### Target File Formats : 
 **Transcription**
