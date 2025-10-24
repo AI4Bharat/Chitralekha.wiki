@@ -45,15 +45,11 @@ It is recommended to try one complete flow of process - Starting with transcript
 
 * And attempting a Transcription edit task
 
-![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/4dc1f001-9cb3-453a-b314-e7905103bfce)
+<img src="https://github.com/user-attachments/assets/2bf1dc56-2b76-4640-881a-2a9548826793" />
 
 * A Translation-VoiceOver edit task
 
-![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/21a477cb-d6ee-4b0c-a118-44d4111776fd)
-
-* And a Voice Over edit task
-
-![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/74f4f71a-d9e8-4eea-b6b7-8db102f6eefc)
+<img src="https://github.com/user-attachments/assets/42ad52f7-6c07-43ba-8937-576ab9918405" />
 
 5. **Revisit the Demo Videos**
 
