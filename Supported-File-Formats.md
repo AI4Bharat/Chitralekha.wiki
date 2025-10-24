@@ -2,7 +2,7 @@
 ### Source File Formats :
 Chitralekha is currently supporting audio & video from any online storage such as:
 1. Azure Blob
-2. S3
+2. S3 Storage
 3. Google Drive (mp3 and mp4)
 
 Note: **Youtube is currently not supported**
