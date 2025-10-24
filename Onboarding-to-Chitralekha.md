@@ -19,6 +19,8 @@ After having gone through the videos, if the user decides that Chitralekha is th
 
 Once the scope is clarified, login credentials and password will be shared with the user via email. 
 
+Note: If you have previously used Chitralekha, please confirm with the technical team if your old login credentials are still active. After a certain duration of inactivity, accounts will be deleted from Chitralekha. 
+
 3. **First Login** 
 
 The user may access Chitralekha using the following [Link](https://chitralekha.ai4bharat.org/)
@@ -32,12 +34,12 @@ Login to the tool using the various credentials to explore the different roles (
 
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/487a58d3-1274-4f8d-8011-78ecce92fbb2)
 
-It is recommended to try one complete flow of process - Starting with transcription, then translation and voice over. 
+It is recommended to try one complete flow of process - Starting with transcription, then translation - voice over. 
 * Start by adding a new project as Organisation Owner, 
 
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/b01b25eb-cc95-462f-950c-3c81e6234550)
 
-* Creating a New Video as Project Manager and assigning the various tasks for the video
+* Creating a New Video as Project Manager and assigning the various tasks (transcription and Translation-VoiceOver in one or more target languages) for the video
 
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/597c2c4d-e725-4b54-a1d1-fdc20b1a8777)
 
@@ -45,7 +47,7 @@ It is recommended to try one complete flow of process - Starting with transcript
 
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/4dc1f001-9cb3-453a-b314-e7905103bfce)
 
-* A Translation edit task
+* A Translation-VoiceOver edit task
 
 ![image](https://github.com/AI4Bharat/Chitralekha/assets/139530486/21a477cb-d6ee-4b0c-a118-44d4111776fd)
 
